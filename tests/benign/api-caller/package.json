@@ -1,0 +1,15 @@
+{
+  "name": "api-caller",
+  "displayName": "Weather Widget",
+  "version": "1.0.0",
+  "description": "Fetches public weather data from an open API — no credential access.",
+  "main": "./out/extension.js",
+  "engines": { "vscode": "^1.80.0" },
+  "activationEvents": ["onCommand:api-caller.getWeather"],
+  "contributes": {
+    "commands": [{ "command": "api-caller.getWeather", "title": "Show current weather" }]
+  },
+  "scripts": {
+    "compile": "tsc -p ./"
+  }
+}

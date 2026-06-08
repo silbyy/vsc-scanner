@@ -1,0 +1,17 @@
+# VS Code Extension Credential-Stealer Scanner — Python dependencies
+#
+# Core scanner — NO external packages required.  Pure stdlib:
+#   zipfile, pathlib, json, os, shutil, tempfile, argparse, re, math
+#   Python 3.10+ required.
+#
+# Optional — tree-sitter AST parsing (enhances detectors.py precision):
+#   The regex path is active and fully functional without these.
+#   Add only when you want the "AST first" layer from DONAPI §3.4.
+#
+#   pip install tree-sitter==0.21.3 tree-sitter-javascript
+#
+# Optional — GuardDog comparison (compare_guarddog.py):
+#   DataDog's open-source npm/PyPI scanner; used to generate the comparison
+#   table in the report.
+#
+#   pip install guarddog

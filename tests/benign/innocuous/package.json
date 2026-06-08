@@ -1,0 +1,12 @@
+{
+  "name": "innocuous",
+  "displayName": "Hello World",
+  "version": "1.0.0",
+  "description": "Purely UI extension — no file I/O, no network.",
+  "main": "./out/extension.js",
+  "engines": { "vscode": "^1.80.0" },
+  "activationEvents": ["onCommand:innocuous.hello"],
+  "contributes": {
+    "commands": [{ "command": "innocuous.hello", "title": "Say Hello" }]
+  }
+}

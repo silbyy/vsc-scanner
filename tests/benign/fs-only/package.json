@@ -1,0 +1,15 @@
+{
+  "name": "fs-only",
+  "displayName": "FS Only",
+  "version": "1.0.0",
+  "description": "Reads local workspace files — no network access.",
+  "main": "./out/extension.js",
+  "engines": { "vscode": "^1.80.0" },
+  "activationEvents": ["onCommand:fs-only.readWorkspace"],
+  "contributes": {
+    "commands": [{ "command": "fs-only.readWorkspace", "title": "Count workspace files" }]
+  },
+  "scripts": {
+    "compile": "tsc -p ./"
+  }
+}

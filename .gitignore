@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Extracted .vsix temp folders
+/tmp_vsix_*/
+
+# macOS
+.DS_Store
+
+# IDEs
+.vscode/settings.json
+.idea/
+*.swp
+
+# Test outputs
+*.log
